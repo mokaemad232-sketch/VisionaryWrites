@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://visionarywrites-d56.pages.dev/sitemap.xml
